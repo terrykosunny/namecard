@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
-  "value": 18.46,
-  "prev": 18.38,
-  "change": 0.08,
-  "changePct": 0.44,
+  "date": "2026-12-04",
+  "value": 21.67,
+  "prev": 18.46,
+  "change": 3.21,
+  "changePct": 17.39,
   "source": "FRED VIXCLS"
 }
