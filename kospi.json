@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-14",
-  "value": 5131.24,
-  "prev": 5064.32,
-  "change": 66.92,
-  "changePct": 1.32,
+  "date": "2026-12-15",
+  "value": 5010.04,
+  "prev": 5131.24,
+  "change": -121.2,
+  "changePct": -2.36,
   "note": "기준",
   "source": "Yahoo ^KS11"
 }
