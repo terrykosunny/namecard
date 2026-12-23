@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-23",
-  "value": 1339.42,
+  "date": "2026-12-24",
+  "value": 1337.05,
   "prev": 1336.6,
-  "change": 2.82,
-  "changePct": 0.21,
+  "change": 0.45,
+  "changePct": 0.03,
   "note": "기준",
   "source": "Yahoo KRW=X"
 }
