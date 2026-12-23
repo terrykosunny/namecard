@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21",
-  "value": 7349.16,
-  "prev": 7301.33,
-  "change": 47.83,
-  "changePct": 0.66,
+  "date": "2026-12-22",
+  "value": 7318.07,
+  "prev": 7349.16,
+  "change": -31.09,
+  "changePct": -0.42,
   "source": "FRED SP500"
 }
